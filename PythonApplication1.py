@@ -5,7 +5,7 @@
 
 import pandas as pd
 
-df = pd.read_excel(r"C:\Users\kasza\Documents\UiPath\MovieDatabase\files\Book1.xlsx")
+df = pd.read_excel(r"") #FILE PATH (IDEALLY EXCEL) TO GO HERE
 row = 0
 
 movies = {
@@ -71,4 +71,5 @@ for i in users:
         if j == -1:
             movie_keys = list(movies.keys())
             score = ((movies.get(movie_keys[pos-1])[0] * users.get(i)[0][0]) + (movies.get(movie_keys[pos-1])[1] * users.get(i)[0][1])) / 5
+
             print(movie_keys[pos-1] + ": " + str(score))
